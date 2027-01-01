@@ -1,53 +1,28 @@
 {
-  "name": "clinic-pwa",
-  "version": "0.1.0",
+  "name": "clinic-scheduling-reviewer",
+  "version": "2.0.0",
   "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev -H 127.0.0.1",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "start": "next start -H 127.0.0.1",
+    "test": "node --test tests/*.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "test:rendered": "node --test tests/rendered-reviewer.check.mjs"
   },
   "dependencies": {
-    "@hookform/resolvers": "^5.2.2",
-    "@prisma/client": "^7.3.0",
-    "@radix-ui/react-dialog": "^1.1.15",
-    "@radix-ui/react-dropdown-menu": "^2.1.16",
-    "@radix-ui/react-select": "^2.2.6",
-    "@radix-ui/react-tabs": "^1.1.13",
-    "@radix-ui/react-toast": "^1.2.15",
-    "@radix-ui/react-tooltip": "^1.2.8",
-    "class-variance-authority": "^0.7.1",
-    "clsx": "^2.1.1",
-    "date-fns": "^4.1.0",
-    "framer-motion": "^12.31.0",
-    "lucide-react": "^0.563.0",
-    "next": "16.1.6",
-    "next-pwa": "^5.6.0",
-    "next-themes": "^0.4.6",
-    "prisma": "^7.3.0",
-    "radix-ui": "^1.4.3",
-    "react": "19.2.3",
-    "react-day-picker": "^9.13.0",
-    "react-dom": "19.2.3",
-    "react-hook-form": "^7.71.1",
-    "react-markdown": "^10.1.0",
-    "sonner": "^2.0.7",
-    "tailwind-merge": "^3.4.0",
-    "workbox-webpack-plugin": "^7.4.0",
-    "zod": "^4.3.6"
+    "next": "16.5.3",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
   },
   "devDependencies": {
-    "@tailwindcss/forms": "^0.5.11",
-    "@tailwindcss/postcss": "^4",
-    "@tailwindcss/typography": "^0.5.19",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^9",
-    "eslint-config-next": "16.1.6",
-    "tailwindcss": "^4",
-    "tw-animate-css": "^1.4.0",
-    "typescript": "^5"
+    "typescript": "5.9.3",
+    "@types/node": "22.15.3",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3"
   }
 }

@@ -1,109 +1,24 @@
-<div align="center">
+# Clinic appointment scheduling reviewer
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1a1f35,100:58A6FF&height=160&section=header&text=Doctor%20Clinic%20Appointment&fontSize=30&fontColor=58A6FF&fontAlignY=45&animation=fadeIn"/>
+This is a fictional scheduling workflow prototype, **not an authorized clinic site, appointment service, medical advisor or production PWA**. Newly authored fixed historical slots demonstrate selection, occupied slot conflict, missing evidence and repeat review. The current real time, real clinic availability and patient identity are not verified; even a selected illustrative open slot is only a preview. No actual appointment, reminder, payment or notification is created. No patient details, symptoms, contacts or provider credentials are requested.
 
-# 🏥 Doctor Clinic Appointment System
-
-**A Progressive Web App (PWA) for seamless doctor-patient appointment booking, clinic management, and AI-assisted healthcare navigation — installable on any device.**
-
-[![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)](https://web.dev/progressive-web-apps)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://javascript.info)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org)
-[![Healthcare](https://img.shields.io/badge/Healthcare%20AI-FF6B6B?style=for-the-badge&logo=heart&logoColor=white)]()
-
-</div>
-
----
-
-## 🧠 Overview
-
-A **healthcare-focused Progressive Web App** that streamlines the doctor-patient appointment workflow end-to-end. Patients can browse doctors by specialization, check availability, book appointments, and receive instant confirmations — all from a mobile-friendly, installable web experience.
-
----
-
-## ✨ Features
-
-| Feature | Description |
-|---------|-------------|
-| 📅 **Appointment Booking** | Browse available slots and book in one click |
-| 👨‍⚕️ **Doctor Profiles** | View specialization, availability, ratings, and experience |
-| 🔔 **Notifications** | Appointment reminders and booking status updates |
-| 📱 **PWA Support** | Install on home screen, works offline with service workers |
-| 🤖 **AI Health Assistant** | Symptom checker and smart appointment recommendations |
-| 📋 **Patient Dashboard** | View, manage, and cancel upcoming & past appointments |
-| 🔒 **Secure Auth** | Patient login with protected booking data |
-
----
-
-## 🛠️ Tech Stack
-
-| Layer | Technology |
-|-------|------------|
-| **Architecture** | Progressive Web App (PWA) |
-| **Frontend** | HTML5, CSS3, JavaScript |
-| **Offline** | Service Workers |
-| **Installable** | Web App Manifest |
-| **Backend** | Node.js / Express |
-| **Database** | MongoDB / Firebase |
-
----
-
-## 📁 Project Structure
-
-```
-DOCTOR-CLINIC-APPOINTMENT-WEBSITE-/
-└── clinic-pwa/
-    ├── index.html              # App entry point
-    ├── manifest.json           # PWA manifest (icons, name, theme)
-    ├── sw.js                   # Service worker (offline support)
-    ├── src/
-    │   ├── pages/              # App views (home, doctors, booking)
-    │   ├── components/         # Reusable UI components
-    │   ├── api/                # Backend API calls
-    │   └── utils/              # Helper functions
-    └── assets/                 # Icons, images, fonts
-```
-
----
-
-## 🚀 Getting Started
-
-```bash
-# Clone the repository
-git clone https://github.com/JSR2406/DOCTOR-CLINIC-APPOINTMENT-WEBSITE-.git
-cd DOCTOR-CLINIC-APPOINTMENT-WEBSITE-/clinic-pwa
-
-# Install dependencies
-npm install
-
-# Start development server
+## Run
+Node 24:
+```sh
+cd clinic-pwa
+npm ci
+npm test
+npm run build
+npm run typecheck
 npm start
 ```
+No secrets, database, fonts, external services or medical content are needed. The existing source retained in legacy components and Prisma schema is not mounted by the reviewer, and is not approved for activation. All prior patient-facing public routes display explicit fictional/unavailable states. No service worker/offline installation behavior is claimed.
 
-Open [http://localhost:3000](http://localhost:3000)
+## Why the original flow is not ready
+- Booking/contact forms simulated success and logged personal data; no server booking/contact service or authenticated user/admin routes were present.
+- Clinic availability and notifications were displayed without an authoritative schedule or confirmed message. Clinic/start index in Prisma is not an interval conflict constraint.
+- Payment status fields are not payment settlement verification. No provider charge or webhook is implemented.
+- Historical clinical claims, provider credentials, prices, testimonials, and chatbot symptom suggestions are not verified and are not exposed in the reviewer.
+- To release: verify the clinic's identity/authorization and clinical content; design authenticated patient/admin boundaries, role-specific access, consent and minimization; implement real server-side time zone validation, locking/exclusion or transactional concurrent booking, idempotency, cancellation and payment webhook verification; add auditing, retention/deletion, legal/privacy review, no diagnosis via chatbot, approved communication and human review; test actual workflow, accessibility, abuse, load and recovery in authorized staging before release. Nothing here confirms actual availability, medical efficacy or production readiness.
 
-**Testing PWA features:**
-1. Open Chrome DevTools
-2. Navigate to Application > Service Workers
-3. Check offline mode and installability
-
----
-
-## 💡 Use Cases
-
-- **Patients** — Find nearby doctors and book appointments instantly
-- **Clinics** — Manage appointment calendar and reduce no-shows
-- **Healthcare** — Foundation for telemedicine and video consultation
-
----
-
-## 👨‍💻 Author
-
-**Janmejay Singh Rathore**
-- 🐙 GitHub: [@JSR2406](https://github.com/JSR2406)
-- 💼 LinkedIn: [janmejay-singh-rathore](https://linkedin.com/in/janmejay-singh-rathore)
-- 📧 Email: janmejaysingh2406@gmail.com
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:0D1117&height=100&section=footer"/>
-</div>
+Original author: Janmejay Singh Rathore.
